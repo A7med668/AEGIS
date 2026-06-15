@@ -1,0 +1,43 @@
+# Python
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / React
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+
+# Runtime storage / generated analysis
+storage/
+backend/storage/
+storage/jobs/
+*.mp4
+*.webm
+*.apk
+
+# Evaluation APK datasets
+evaluation_dataset/benign/*.apk
+evaluation_dataset/malware/*.apk
+evaluation_dataset/suspicious/*.apk
+evaluation_dataset/results/
+
+# Environment / secrets
+.env
+backend/.env
+frontend/.env
+*.env
+
+# Database / local data
+*.sqlite
+*.db
+postgres_data/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
